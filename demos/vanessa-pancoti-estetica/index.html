@@ -1,23 +1,71 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vanessa Pancoti Depilação & Estética | Campinas - SP</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>body { font-family: 'Plus Jakarta Sans', sans-serif; } .font-editorial { font-family: 'Cormorant Garamond', serif; }</style>
+  <title>Vanessa Pancoti — Fotodepilação, Laser & Estética em Campinas</title>
+  <meta name="description" content="Depilação a laser/LED, protocolos de clareamento e estética facial na Av. Camucim, 220 — Campinas - SP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/f4-engine.css" />
 </head>
-<body class="bg-[#FAF7F5] text-stone-900 antialiased">
-  <div class="bg-stone-900 text-amber-100 text-xs py-2 px-4 text-center font-medium">✨ Vitrine Digital Premium criada sob medida para <strong>Vanessa Pancoti Depilação & Estética</strong></div>
-  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-16 space-y-16">
-    <section class="bg-white rounded-[2rem] p-8 sm:p-12 shadow-sm border border-stone-200/70 text-center space-y-6">
-      <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-tr from-amber-700 via-rose-400 to-amber-200 p-0.5 shadow-md"><div class="w-full h-full bg-white rounded-full flex items-center justify-center font-editorial text-2xl font-bold text-stone-800">VP</div></div>
-      <div class="space-y-2"><span class="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.2em] text-amber-800 font-semibold bg-amber-50 px-3.5 py-1 rounded-full">Estética & Laser • Campinas</span><h1 class="font-editorial text-4xl sm:text-6xl font-bold text-stone-900 leading-tight">Vanessa Pancoti Depilação & Estética</h1><p class="text-stone-600 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">Atendimento delicado com biossegurança rigorosa, depilação a laser/LED confortável, protocolos de clareamento e cuidados com a pele.</p></div>
-      <div class="max-w-md mx-auto space-y-3 pt-2"><a href="https://wa.me/5519997104472" target="_blank" rel="noopener" class="w-full flex items-center justify-between bg-stone-900 hover:bg-stone-800 text-amber-50 font-semibold px-6 py-4 rounded-2xl shadow-md transition"><span>✨ Agendar pelo WhatsApp (19) 99710-4472</span><span>→</span></a></div>
-    </section>
-    <section class="space-y-8"><h2 class="font-editorial text-3xl sm:text-5xl font-bold text-stone-900 text-center">Especialidades</h2><div class="grid sm:grid-cols-2 gap-5"><div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm space-y-2"><h3 class="font-bold text-stone-900 text-lg">Depilação a Laser / LED & Cera</h3><p class="text-sm text-stone-600">Tecnologia moderna e técnica delicada para pele lisa e bem cuidada.</p></div><div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm space-y-2"><h3 class="font-bold text-stone-900 text-lg">Limpeza de Pele Profunda</h3><p class="text-sm text-stone-600">Extração cuidadosa, hidratação e renovação do viço facial.</p></div><div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm space-y-2"><h3 class="font-bold text-stone-900 text-lg">Protocolos de Clareamento</h3><p class="text-sm text-stone-600">Tratamentos específicos para uniformização de áreas delicadas.</p></div><div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm space-y-2"><h3 class="font-bold text-stone-900 text-lg">Massagem Relaxante & Spa</h3><p class="text-sm text-stone-600">Pausa revigorante para aliviar tensões e cuidar de você.</p></div></div></section>
-    <section class="bg-stone-900 text-stone-100 rounded-[2rem] p-8 sm:p-12 text-center space-y-5"><h2 class="font-editorial text-3xl sm:text-4xl font-bold text-amber-100">Reserve Seu Horário</h2><p class="text-stone-300 text-sm sm:text-base">Av. Camucim, 220 - Sala 3 — Parque Universitário, Campinas - SP • (19) 99710-4472</p><a href="https://wa.me/5519997104472" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-amber-200 hover:bg-amber-300 text-stone-950 font-bold px-8 py-4 rounded-2xl transition">Chamar no WhatsApp</a></section>
-  </main>
+<body>
+  <div id="app"></div>
+  <script>
+    window.CLINIC_DATA = {
+      edition: "estetica",
+      name: "Vanessa Pancoti Depilação & Estética",
+      shortName: "Vanessa Pancoti",
+      monogram: "VP",
+      watermark: "PANCOTI",
+      subnicho: "Laser, Epilação Técnica & Estética",
+      city: "Campinas - SP",
+      cityShort: "Campinas",
+      neighborhood: "Parque Universitário",
+      addressShort: "Av. Camucim, 220 · Sala 3",
+      addressFull: "Av. Camucim, 220 - Sala 3, Parque Universitário",
+      phone: "5519997104472",
+      phoneFormatted: "(19) 99710-4472",
+      rating: "5.0",
+      reviewsCount: 44,
+      eyebrow: "Tecnologia a Laser & Estética · Campinas",
+      heroTitleHtml: "Conforto térmico, biossegurança e pele <span class=\"accent-word\">uniforme</span> o ano <span class=\"accent-word\">inteiro.</span>",
+      heroSubtitle: "Especialista em depilação tecnológica LED/Laser, clareamento de áreas delicadas e estética facial em Campinas — com atendimento reservado e parâmetros ajustados ao seu fototipo.",
+      sealText: "VANESSA PANCOTI · LASER & ESTÉTICA · ",
+      stats: [
+        { num: "5.0", decimals: 1, suffix: "/5", label: "Nota Máxima", sub: "100% de recomendações positivas" },
+        { num: "44", prefix: "+", label: "Avaliações Reais", sub: "Clientes recorrentes na unidade" },
+        { num: "100", suffix: "%", label: "Descartáveis", sub: "Rigor absoluto em biossegurança" },
+        { num: "1", suffix: ":1", label: "Cabine Privativa", sub: "Atendimento individual sem espera" }
+      ],
+      manifesto: "Procedimentos íntimos e a laser exigem mais do que equipamento potente: pedem privacidade real, calibração segura por fototipo e delicadeza técnica.",
+      manifestoAccents: ["privacidade", "calibração", "segura", "delicadeza"],
+      bento: [
+        { title: "Parametrização individual por fototipo", desc: "Ajustamos energia e resfriamento a cada sessão para máxima eficácia na redução do pelo com conforto real." },
+        { title: "Especialização em clareamento cutâneo", desc: "Protocolos dermocosméticos suaves voltados à uniformização de axilas, virilha e áreas de atrito." },
+        { title: "Atendimento direto com a especialista", desc: "Acompanhamento contínuo da evolução de cada área tratada na Sala 3 da Av. Camucim." }
+      ],
+      specialties: [
+        { title: "Depilação a Laser / LED & Cera", badge: "Alta Eficácia", desc: "Redução duradoura com ponteira resfriada ou epilação técnica de baixa agressão à barreira da pele.", photo: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Clareamento de Áreas Delicadas", badge: "Uniformidade", desc: "Associação segura de ativos despigmentantes e renovadores sem efeito rebote.", photo: "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Limpeza de Pele & Hidratação", badge: "Equilíbrio", desc: "Extração cuidadosa, controle de oleosidade e restauração imediata do toque aveludado.", photo: "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Massagem Relaxante & Spa dos Pés", badge: "Descompressão", desc: "Protocolos sensoriais para alívio de tensão muscular e renovação completa.", photo: "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1000&q=80" }
+      ],
+      testimonials: [
+        { quote: "Ambiente impecável de limpo, atendimento super reservado e resultado do laser visível já nas primeiras sessões.", author: "T. Mendes", tag: "Campinas · 5.0" },
+        { quote: "A Vanessa tem uma mão extremamente leve e explica todos os cuidados pós-procedimento.", author: "K. Lacerda", tag: "Cliente Verificada" }
+      ],
+      steps: [
+        { title: "Anamnese Cutânea & Fototipo", desc: "Verificação de histórico da pele, exposição solar e sensibilidade antes de iniciar." },
+        { title: "Definição das Regiões & Intervalos", desc: "Planejamento claro do ciclo fisiológico para não desperdiçar sessões." },
+        { title: "Sessão em Cabine Reservada", desc: "Execução pontual, higiênica e confortável." },
+        { title: "Orientação Pós-Procedimento", desc: "Suporte próximo pelo WhatsApp para manter a pele íntegra e uniforme." }
+      ]
+    };
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script defer src="../assets/f4-engine.js"></script>
 </body>
 </html>
