@@ -1,17 +1,71 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Studio Novare Fisioterapia & Pilates | Jardim Proença, Campinas - SP</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>body { font-family: 'Inter', sans-serif; }</style>
+  <title>Studio Novare — Fisioterapia & Pilates Clínico no Jardim Proença, Campinas</title>
+  <meta name="description" content="Fisioterapia ortopédica, reabilitação da coluna e Pilates clínico na Av. Dr. Antônio Carlos Sáles Júnior, 274 — Jardim Proença, Campinas - SP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/f4-engine.css" />
 </head>
-<body class="bg-white text-slate-900 antialiased">
-  <div class="bg-blue-950 text-blue-100 text-xs py-2 px-4 text-center font-medium">✨ Página Institucional de Autoridade preparada para <strong>Studio Novare Fisioterapia & Pilates</strong></div>
-  <header class="border-b border-slate-200 bg-white sticky top-0 z-40"><div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-lg bg-blue-900 text-white font-bold flex items-center justify-center">SN</div><div><p class="font-extrabold text-slate-900 leading-none">Studio Novare</p><p class="text-xs text-slate-500 mt-1">Fisioterapia & Pilates • Jardim Proença, Campinas - SP</p></div></div><a href="https://wa.me/5519998333167" target="_blank" rel="noopener" class="bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition">Agendar Avaliação</a></div></header>
-  <section class="bg-slate-50 border-b border-slate-200/80 py-16 sm:py-24"><div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-12 items-center"><div class="space-y-6"><div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-800 bg-blue-100/80 px-3 py-1.5 rounded-md">Avaliação 5.0 ★ • Jardim Proença, Campinas</div><h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 leading-tight">Fisioterapia e Pilates com foco em reabilitação, postura e alívio da dor.</h1><p class="text-slate-600 text-base sm:text-lg leading-relaxed">Acompanhamento individualizado por fisioterapeutas no Jardim Proença para restaurar sua mobilidade, condicionamento físico e qualidade de vida duradoura.</p><div class="flex flex-wrap gap-4 pt-2"><a href="https://wa.me/5519998333167" target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-7 py-4 rounded-xl shadow-md transition">Chamar no WhatsApp (19) 99833-3167 →</a></div></div><div class="bg-white rounded-2xl p-7 sm:p-9 border border-slate-200 shadow-sm space-y-6"><h2 class="text-xl font-extrabold text-slate-900">Cuidado em 3 Pilares</h2><div class="space-y-4"><p class="text-sm text-slate-600"><strong>1. Avaliação Funcional:</strong> Entendemos suas queixas, rotina e objetivos antes de iniciar.</p><p class="text-sm text-slate-600"><strong>2. Pilates Clínico & Fisio:</strong> Exercícios supervisionados respeitando seu ritmo.</p><p class="text-sm text-slate-600"><strong>3. Evolução Contínua:</strong> Menos dores na coluna e mais disposição diária.</p></div></div></div></section>
-  <footer class="bg-slate-900 text-slate-400 text-xs py-8 text-center">© 2026 Studio Novare Fisioterapia & Pilates • Av. Dr. Antônio Carlos Sáles Júnior, 274 - Jardim Proença I, Campinas - SP • (19) 99833-3167</footer>
+<body>
+  <div id="app"></div>
+  <script>
+    window.CLINIC_DATA = {
+      edition: "fisio",
+      name: "Studio Novare Fisioterapia & Pilates",
+      shortName: "Studio Novare",
+      monogram: "NV",
+      watermark: "NOVARE",
+      subnicho: "Fisioterapia Clínica & Pilates",
+      city: "Campinas - SP",
+      cityShort: "Campinas",
+      neighborhood: "Jardim Proença",
+      addressShort: "Av. Antônio C. Sáles Jr., 274",
+      addressFull: "Av. Dr. Antônio Carlos Sáles Júnior, 274 - Jardim Proença I",
+      phone: "5519998333167",
+      phoneFormatted: "(19) 99833-3167",
+      rating: "5.0",
+      reviewsCount: 64,
+      eyebrow: "Biomecânica & Reabilitação · Jardim Proença · Campinas",
+      heroTitleHtml: "Movimento sem dor, força construída com <span class=\"accent-word\">critério</span> <span class=\"accent-word\">clínico.</span>",
+      heroSubtitle: "No Studio Novare, fisioterapia ortopédica e Pilates clínico caminham juntos para tratar a raiz biomecânica da dor e devolver autonomia duradoura ao seu corpo.",
+      sealText: "STUDIO NOVARE · NOTA 5.0 · CAMPINAS · ",
+      stats: [
+        { num: "5.0", decimals: 1, suffix: "/5", label: "Avaliação Máxima", sub: "Reconhecimento unânime dos alunos" },
+        { num: "64", prefix: "+", label: "Relatos Verificados", sub: "Histórias reais de recuperação" },
+        { num: "100", suffix: "%", label: "Fisioterapeutas", sub: "Supervisão clínica em todas as aulas" },
+        { num: "1", suffix: ":1", label: "Olhar Biomecânico", sub: "Exercícios adaptados à sua articulação" }
+      ],
+      manifesto: "Analgésicos silenciam o sintoma por algumas horas; o movimento guiado por fisioterapeutas corrige a causa e devolve liberdade para a vida inteira.",
+      manifestoAccents: ["movimento", "fisioterapeutas", "causa", "liberdade"],
+      bento: [
+        { title: "Prescrição baseada em avaliação funcional", desc: "Nenhum aluno entra em um treino genérico: avaliamos mobilidade de coluna, quadril, histórico de lesões e rotina antes de prescrever." },
+        { title: "Equipamentos calibrados e espaço amplo", desc: "Estrutura completa na Av. Dr. Antônio Carlos Sáles Júnior, pensada para reabilitação segura e evolução progressiva de carga." },
+        { title: "Transição segura da dor para a performance", desc: "Integramos recursos de fisioterapia analgésica e fortalecimento ativo em Pilates para evitar recidivas." }
+      ],
+      specialties: [
+        { title: "Reabilitação de Coluna & Articulações", badge: "Alívio da Dor", desc: "Tratamento conservador para hérnias discais, lombalgias, cervicalgias e lesões de ombro e joelho.", photo: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Pilates Clínico Supervisionado", badge: "Estabilidade", desc: "Fortalecimento profundo de core, controle motor e alinhamento postural conduzido por fisioterapeutas.", photo: "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Fisioterapia Ortopédica & Pós-Operatória", badge: "Recuperação", desc: "Protocolos acelerados e seguros para retorno funcional às atividades diárias e esportivas.", photo: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Longevidade & Mobilidade Ativa", badge: "Prevenção", desc: "Treinamento de equilíbrio, flexibilidade e força protetora para adultos e público sênior.", photo: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1000&q=80" }
+      ],
+      testimonials: [
+        { quote: "Cheguei travado da lombar e hoje treino sem nenhuma dor. Atenção técnica incomparável no Jardim Proença.", author: "H. Silveira", tag: "Nota 5.0 · Campinas" },
+        { quote: "Cada exercício é corrigido nos detalhes pelas fisioterapeutas. Estrutura impecável.", author: "M. Fontes", tag: "Aluna Verificada" }
+      ],
+      steps: [
+        { title: "Avaliação Cinético-Funcional", desc: "Testes de mobilidade, força e identificação dos padrões compensatórios que geram dor." },
+        { title: "Plano Individual de Reabilitação / Pilates", desc: "Definição da frequência semanal ideal e metas funcionais mensuráveis." },
+        { title: "Sessões Supervisionadas", desc: "Progressão segura em aparelhos e solo sob olhar constante do fisioterapeuta." },
+        { title: "Autonomia & Manutenção", desc: "Corpo mais forte, estável e preparado para suas demandas reais." }
+      ]
+    };
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script defer src="../assets/f4-engine.js"></script>
 </body>
 </html>
