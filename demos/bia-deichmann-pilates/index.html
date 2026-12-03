@@ -1,17 +1,71 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Studio Pilates Bia Deichmann | Sousas, Campinas - SP</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>body { font-family: 'Inter', sans-serif; }</style>
+  <title>Studio Pilates Bia Deichmann — Movimento & Longevidade em Sousas, Campinas</title>
+  <meta name="description" content="Pilates personalizado, postura e saúde articular na Av. Dr. Antônio Carlos Couto de Barros, 964 — Sousas, Campinas - SP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/f4-engine.css" />
 </head>
-<body class="bg-white text-slate-900 antialiased">
-  <div class="bg-blue-950 text-blue-100 text-xs py-2 px-4 text-center font-medium">✨ Página Institucional de Autoridade preparada para <strong>Studio Pilates Bia Deichmann</strong></div>
-  <header class="border-b border-slate-200 bg-white sticky top-0 z-40"><div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-lg bg-blue-900 text-white font-bold flex items-center justify-center">BD</div><div><p class="font-extrabold text-slate-900 leading-none">Pilates Bia Deichmann</p><p class="text-xs text-slate-500 mt-1">Sousas • Campinas - SP</p></div></div><a href="https://wa.me/5519991379970" target="_blank" rel="noopener" class="bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition">Agendar Aula</a></div></header>
-  <section class="bg-slate-50 border-b border-slate-200/80 py-16 sm:py-24"><div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-12 items-center"><div class="space-y-6"><div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-800 bg-blue-100/80 px-3 py-1.5 rounded-md">Referência em Movimento & Saúde • Sousas</div><h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 leading-tight">Força, postura e longevidade através do Pilates em Sousas.</h1><p class="text-slate-600 text-base sm:text-lg leading-relaxed">Estúdio acolhedor na Av. Dr. Antônio Carlos Couto de Barros com atendimento personalizado para saúde da coluna, mobilidade articular e bem-estar físico.</p><div class="flex flex-wrap gap-4 pt-2"><a href="https://wa.me/5519991379970" target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-7 py-4 rounded-xl shadow-md transition">Chamar no WhatsApp (19) 99137-9970 →</a></div></div><div class="bg-white rounded-2xl p-7 sm:p-9 border border-slate-200 shadow-sm space-y-4"><h2 class="text-xl font-extrabold text-slate-900">Unidade Sousas — Campinas</h2><p class="text-sm text-slate-600">✓ Planos adaptados ao seu condicionamento e objetivo</p><p class="text-sm text-slate-600">✓ Foco em alinhamento postural, prevenção de dores e vitalidade</p><p class="text-sm text-slate-800 font-semibold pt-2">📍 Av. Dr. Antônio Carlos Couto de Barros, 964 — Sousas, Campinas - SP</p><p class="text-sm text-slate-600">📞 WhatsApp: (19) 99137-9970</p></div></div></section>
-  <footer class="bg-slate-900 text-slate-400 text-xs py-8 text-center">© 2026 Studio Pilates Bia Deichmann • Av. Dr. Antônio Carlos Couto de Barros, 964 - Sousas, Campinas - SP • (19) 99137-9970</footer>
+<body>
+  <div id="app"></div>
+  <script>
+    window.CLINIC_DATA = {
+      edition: "fisio",
+      name: "Studio Pilates Bia Deichmann",
+      shortName: "Bia Deichmann Pilates",
+      monogram: "BD",
+      watermark: "DEICHMANN",
+      subnicho: "Pilates Autoral & Saúde Articular",
+      city: "Campinas - SP",
+      cityShort: "Campinas",
+      neighborhood: "Sousas",
+      addressShort: "Av. Couto de Barros, 964",
+      addressFull: "Av. Dr. Antônio Carlos Couto de Barros, 964 - Sousas",
+      phone: "5519991379970",
+      phoneFormatted: "(19) 99137-9970",
+      rating: "5.0",
+      reviewsCount: 48,
+      eyebrow: "Movimento Consciente · Sousas · Campinas",
+      heroTitleHtml: "Força elegante, coluna <span class=\"accent-word\">estável</span> e corpo <span class=\"accent-word\">longevo.</span>",
+      heroSubtitle: "Na principal avenida de Sousas, o Studio Bia Deichmann entrega uma prática de Pilates refinada e individualizada — construindo mobilidade, postura e vitalidade real.",
+      sealText: "BIA DEICHMANN · SOUSAS · NOTA 5.0 · ",
+      stats: [
+        { num: "5.0", decimals: 1, suffix: "/5", label: "Reputação em Sousas", sub: "Excelência reconhecida pelos alunos" },
+        { num: "48", prefix: "+", label: "Relatos Públicos", sub: "Comunidade fiel no distrito" },
+        { num: "100", suffix: "%", label: "Prática Adaptada", sub: "Respeito à biomecânica individual" },
+        { num: "1", suffix: ":1", label: "Atenção Próxima", sub: "Ambiente silencioso e acolhedor" }
+      ],
+      manifesto: "Treinar para a longevidade é construir articulações livres, coluna protegida e consciência corporal que acompanha você fora do estúdio.",
+      manifestoAccents: ["longevidade", "livres", "protegida", "consciência"],
+      bento: [
+        { title: "Localização central na Couto de Barros", desc: "Praticidade para moradores de Sousas e condomínios da região realizarem sua prática sem deslocamento até o centro." },
+        { title: "Metodologia progressiva e sem monotonia", desc: "Sequências fluidas nos equipamentos clássicos que desafiam força profunda, coordenação e respiração." },
+        { title: "Ambiente boutique focado em presença", desc: "Atmosfera calma, longe do barulho de academias convencionais, favorecendo concentração plena." }
+      ],
+      specialties: [
+        { title: "Pilates em Equipamentos & Solo", badge: "Força & Controle", desc: "Trabalho completo de cadeia muscular profunda com foco em alinhamento axial e estabilidade.", photo: "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Reeducação Postural & Coluna", badge: "Alívio", desc: "Descompressão vertebral e fortalecimento direcionado para quem passa horas sentado ou sente rigidez.", photo: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Mobilidade & Flexibilidade Ativa", badge: "Amplitude", desc: "Ganho seguro de amplitude articular para preservar movimentos fluidos em qualquer idade.", photo: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Preparo Físico para Longevidade", badge: "Vitalidade", desc: "Equilíbrio, potência controlada e prevenção de perdas musculares com acompanhamento dedicado.", photo: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1000&q=80" }
+      ],
+      testimonials: [
+        { quote: "O melhor espaço de Pilates em Sousas. Aulas dinâmicas, cuidadosas e ambiente maravilhoso na Couto de Barros.", author: "A. Toledo", tag: "Sousas · 5.0" },
+        { quote: "Minhas dores cervicais sumiram e ganhei uma postura que nunca tive antes.", author: "E. Junqueira", tag: "Aluna Verificada" }
+      ],
+      steps: [
+        { title: "Conversa Inicial & Pré-Avaliação", desc: "Entendemos sua rotina em Sousas, histórico físico e metas pessoais." },
+        { title: "Aula Diagnóstica nos Aparelhos", desc: "Leitura prática da sua mobilidade, respiração e ativação de centro." },
+        { title: "Plano Regular Sob Medida", desc: "Horários fixos com progressão contínua de repertório." },
+        { title: "Corpo Estável no Dia a Dia", desc: "Mais disposição, leveza articular e postura natural." }
+      ]
+    };
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script defer src="../assets/f4-engine.js"></script>
 </body>
 </html>
