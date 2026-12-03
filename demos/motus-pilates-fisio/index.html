@@ -1,17 +1,71 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Motus Studio Pilates & Fisioterapia | Taquaral, Campinas - SP</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>body { font-family: 'Inter', sans-serif; }</style>
+  <title>Motus Studio Pilates & Fisioterapia — Taquaral, Campinas</title>
+  <meta name="description" content="Pilates clínico, Fit Pilates e acompanhamento para gestantes com fisioterapeutas na Rua Paula Bueno, 770 — Taquaral, Campinas - SP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/f4-engine.css" />
 </head>
-<body class="bg-white text-slate-900 antialiased">
-  <div class="bg-blue-950 text-blue-100 text-xs py-2 px-4 text-center font-medium">✨ Página Institucional de Autoridade preparada para <strong>Motus Studio Pilates & Fisioterapia</strong></div>
-  <header class="border-b border-slate-200 bg-white sticky top-0 z-40"><div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-lg bg-blue-900 text-white font-bold flex items-center justify-center">MP</div><div><p class="font-extrabold text-slate-900 leading-none">Motus Studio Pilates</p><p class="text-xs text-slate-500 mt-1">Fisioterapia & Pilates • Taquaral, Campinas - SP</p></div></div><a href="https://wa.me/5519982597807" target="_blank" rel="noopener" class="bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition">Agendar Aula</a></div></header>
-  <section class="bg-slate-50 border-b border-slate-200/80 py-16 sm:py-24"><div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-12 items-center"><div class="space-y-6"><div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-800 bg-blue-100/80 px-3 py-1.5 rounded-md">Turmas Reduzidas com Fisioterapeutas • Taquaral</div><h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 leading-tight">Pilates Clínico, Fit Pilates e Pré-Natal no Taquaral.</h1><p class="text-slate-600 text-base sm:text-lg leading-relaxed">Turmas ultra-reduzidas na Rua Paula Bueno sob supervisão direta de fisioterapeutas para garantir postura correta, fortalecimento seguro e zero sobrecarga articular.</p><div class="flex flex-wrap gap-4 pt-2"><a href="https://wa.me/5519982597807" target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-7 py-4 rounded-xl shadow-md transition">Agendar pelo WhatsApp (19) 98259-7807 →</a></div></div><div class="bg-white rounded-2xl p-7 sm:p-9 border border-slate-200 shadow-sm space-y-4"><h2 class="text-xl font-extrabold text-slate-900">Por Que Treinar no Motus?</h2><p class="text-sm text-slate-600">✓ Turmas reduzidas com correção biomecânica constante</p><p class="text-sm text-slate-600">✓ Conduzido por fisioterapeutas qualificadas</p><p class="text-sm text-slate-600">✓ Protocolos para gestantes (Pré-Natal), coluna e condicionamento</p><p class="text-sm text-slate-800 font-semibold pt-2">📍 Rua Paula Bueno, 770 - Sala 21, Taquaral — Campinas - SP</p></div></div></section>
-  <footer class="bg-slate-900 text-slate-400 text-xs py-8 text-center">© 2026 Motus Studio Pilates & Fisioterapia • Rua Paula Bueno, 770 - Sala 21, Taquaral, Campinas - SP • (19) 98259-7807</footer>
+<body>
+  <div id="app"></div>
+  <script>
+    window.CLINIC_DATA = {
+      edition: "fisio",
+      name: "Motus Studio Pilates & Fisioterapia",
+      shortName: "Motus Pilates",
+      monogram: "MT",
+      watermark: "MOTUS",
+      subnicho: "Pilates Clínico, Fit & Gestantes",
+      city: "Campinas - SP",
+      cityShort: "Campinas",
+      neighborhood: "Taquaral",
+      addressShort: "R. Paula Bueno, 770 · Sl 21",
+      addressFull: "Rua Paula Bueno, 770 - Sala 21, Taquaral",
+      phone: "5519982597807",
+      phoneFormatted: "(19) 98259-7807",
+      rating: "4.9",
+      reviewsCount: 52,
+      eyebrow: "Pilates Supervisionado · Taquaral · Campinas",
+      heroTitleHtml: "Precisão biomecânica em turmas <span class=\"accent-word\">reduzidas</span> no <span class=\"accent-word\">Taquaral.</span>",
+      heroSubtitle: "Na Rua Paula Bueno, o Motus reúne fisioterapeutas especialistas em Pilates Clínico, Fit Pilates e Pré-Natal — com até 3 alunos por horário para correção real.",
+      sealText: "MOTUS PILATES · TAQUARAL · FISIOTERAPEUTAS · ",
+      stats: [
+        { num: "4.9", decimals: 1, suffix: "/5", label: "Índice de Aprovação", sub: "Referência em Pilates no Taquaral" },
+        { num: "3", prefix: "Máx ", label: "Alunos por Horário", sub: "Atenção próxima sem aula coletiva lotada" },
+        { num: "52", prefix: "+", label: "Avaliações Locais", sub: "Alunos ativos e reabilitados" },
+        { num: "100", suffix: "%", label: "Fisioterapeutas", sub: "Segurança articular em cada série" }
+      ],
+      manifesto: "Pilates só entrega transformação postural quando quem conduz entende anatomia clínica e tem tempo de ajustar cada milímetro do seu movimento.",
+      manifestoAccents: ["transformação", "postural", "anatomia", "movimento"],
+      bento: [
+        { title: "Limite rigoroso de alunos por sessão", desc: "Mantemos turmas ultra-reduzidas na Sala 21 da Rua Paula Bueno para garantir adaptação individual de molas e alavancas." },
+        { title: "Referência em Pilates Gestantes no Taquaral", desc: "Protocolos seguros trimestre a trimestre focados em assoalho pélvico, respiração e alívio lombar." },
+        { title: "Equilíbrio entre reabilitação e condicionamento", desc: "Do controle fino da dor crônica ao estímulo metabólico e muscular do Fit Pilates." }
+      ],
+      specialties: [
+        { title: "Pilates Clínico & Postural", badge: "Coluna & Core", desc: "Reeducação do movimento e fortalecimento estabilizador para quem sofre com tensões ou hérnias.", photo: "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Pilates Pré-Natal & Pós-Parto", badge: "Gestantes", desc: "Cuidado especializado com fisioterapeutas para uma gestação ativa, segura e recuperação eficiente.", photo: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Fit Pilates & Tonificação", badge: "Condicionamento", desc: "Dinâmica fluida de força, resistência e definição muscular sem impacto agressivo nas articulações.", photo: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Prevenção de Lesões Esportivas", badge: "Mobilidade", desc: "Equilíbrio muscular complementar para corredores, ciclistas e praticantes de esportes no Taquaral.", photo: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1000&q=80" }
+      ],
+      testimonials: [
+        { quote: "Turma pequenininha onde a fisio realmente olha pra você o tempo todo. Fiz toda minha gestação no Motus!", author: "J. Alencar", tag: "Taquaral · Campinas" },
+        { quote: "Excelente localização na Paula Bueno e evolução nítida de postura em menos de dois meses.", author: "R. Duarte", tag: "Aluno Verificado" }
+      ],
+      steps: [
+        { title: "Pré-Avaliação & Sessão Experimental", desc: "Alinhamos seu objetivo e nível atual antes da primeira prática." },
+        { title: "Mapeamento Postural Inicial", desc: "Identificação de encurtamentos, assimetrias e restrições articulares." },
+        { title: "Prática em Turma Reduzida", desc: "Treino focado com repertório renovado a cada aula." },
+        { title: "Evolução Mensurável", desc: "Ganho progressivo de controle corporal, força e bem-estar." }
+      ]
+    };
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script defer src="../assets/f4-engine.js"></script>
 </body>
 </html>
