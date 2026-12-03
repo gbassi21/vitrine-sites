@@ -1,23 +1,71 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mademoiselle Espaço da Beleza & Estética | Vila Industrial, Campinas - SP</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>body { font-family: 'Plus Jakarta Sans', sans-serif; } .font-editorial { font-family: 'Cormorant Garamond', serif; }</style>
+  <title>Mademoiselle — Estética Facial, Corporal & Beleza na Vila Industrial, Campinas</title>
+  <meta name="description" content="Cuidado estético facial, corporal e design do olhar na Rua Francisco Teodoro, 427 — Vila Industrial, Campinas - SP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/f4-engine.css" />
 </head>
-<body class="bg-[#FAF7F5] text-stone-900 antialiased">
-  <div class="bg-stone-900 text-amber-100 text-xs py-2 px-4 text-center font-medium">✨ Vitrine Digital Premium criada sob medida para <strong>Mademoiselle Espaço da Beleza & Estética</strong></div>
-  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-16 space-y-16">
-    <section class="bg-white rounded-[2rem] p-8 sm:p-12 shadow-sm border border-stone-200/70 text-center space-y-6">
-      <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-tr from-amber-700 via-rose-400 to-amber-200 p-0.5 shadow-md"><div class="w-full h-full bg-white rounded-full flex items-center justify-center font-editorial text-2xl font-bold text-stone-800">ME</div></div>
-      <div class="space-y-2"><span class="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.2em] text-amber-800 font-semibold bg-amber-50 px-3.5 py-1 rounded-full">Estética & Beleza • Vila Industrial</span><h1 class="font-editorial text-4xl sm:text-6xl font-bold text-stone-900 leading-tight">Mademoiselle Espaço da Beleza</h1><p class="text-stone-600 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">Experiência completa de estética facial, corporal e beleza na Vila Industrial com ambiente acolhedor e profissionais especialistas.</p></div>
-      <div class="max-w-md mx-auto space-y-3 pt-2"><a href="https://wa.me/5519989877065" target="_blank" rel="noopener" class="w-full flex items-center justify-between bg-stone-900 hover:bg-stone-800 text-amber-50 font-semibold px-6 py-4 rounded-2xl shadow-md transition"><span>✨ Agendar Horário pelo WhatsApp</span><span>→</span></a></div>
-    </section>
-    <section class="space-y-8"><h2 class="font-editorial text-3xl sm:text-5xl font-bold text-stone-900 text-center">Nossos Cuidados</h2><div class="grid sm:grid-cols-2 gap-5"><div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm space-y-2"><h3 class="font-bold text-stone-900 text-lg">Estética Facial & Revitalização</h3><p class="text-sm text-stone-600">Limpeza de pele, hidratação profunda e protocolos iluminadores.</p></div><div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm space-y-2"><h3 class="font-bold text-stone-900 text-lg">Estética Corporal & Drenagem</h3><p class="text-sm text-stone-600">Massagens modeladoras, drenagem linfática e bem-estar corporal.</p></div><div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm space-y-2"><h3 class="font-bold text-stone-900 text-lg">Sobrancelhas & Olhar</h3><p class="text-sm text-stone-600">Design personalizado realçando a harmonia natural do seu rosto.</p></div><div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm space-y-2"><h3 class="font-bold text-stone-900 text-lg">Beleza Integrada</h3><p class="text-sm text-stone-600">Cuidado completo em um único endereço na Vila Industrial.</p></div></div></section>
-    <section class="bg-stone-900 text-stone-100 rounded-[2rem] p-8 sm:p-12 text-center space-y-5"><h2 class="font-editorial text-3xl sm:text-4xl font-bold text-amber-100">Agende sua Experiência</h2><p class="text-stone-300 text-sm sm:text-base">Rua Francisco Teodoro, 427 — Vila Industrial, Campinas - SP • WhatsApp: (19) 98987-7065</p><a href="https://wa.me/5519989877065" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-amber-200 hover:bg-amber-300 text-stone-950 font-bold px-8 py-4 rounded-2xl transition">Falar pelo WhatsApp</a></section>
-  </main>
+<body>
+  <div id="app"></div>
+  <script>
+    window.CLINIC_DATA = {
+      edition: "estetica",
+      name: "Mademoiselle Espaço da Beleza & Estética",
+      shortName: "Mademoiselle Estética",
+      monogram: "MD",
+      watermark: "MADEMOISELLE",
+      subnicho: "Estética Integrada & Bem-Estar",
+      city: "Campinas - SP",
+      cityShort: "Campinas",
+      neighborhood: "Vila Industrial",
+      addressShort: "R. Francisco Teodoro, 427",
+      addressFull: "Rua Francisco Teodoro, 427 - Vila Industrial",
+      phone: "5519989877065",
+      phoneFormatted: "(19) 98987-7065",
+      rating: "4.8",
+      reviewsCount: 58,
+      eyebrow: "Estética & Autocuidado · Vila Industrial · Campinas",
+      heroTitleHtml: "Estética facial, corporal e beleza em <span class=\"accent-word\">sintonia</span> <span class=\"accent-word\">autoral.</span>",
+      heroSubtitle: "Um refúgio urbano na Rua Francisco Teodoro projetado para unir protocolos faciais, terapias corporais e acabamento impecável com pontualidade rigorosa.",
+      sealText: "MADEMOISELLE · VILA INDUSTRIAL · CAMPINAS · ",
+      stats: [
+        { num: "4.8", decimals: 1, suffix: "/5", label: "Nota Verificada", sub: "Destaque em atendimento na Vila Industrial" },
+        { num: "58", prefix: "+", label: "Clientes Avaliaram", sub: "Consistência e fidelização recorrente" },
+        { num: "4", label: "Núcleos de Cuidado", sub: "Facial, corporal, olhar e beleza" },
+        { num: "100", suffix: "%", label: "Agenda Direta", sub: "Sem intermediários, direto com nossa equipe" }
+      ],
+      manifesto: "Autocuidado verdadeiro acontece quando técnica estética apurada, higiene impecável e acolhimento caminham juntos em cada visita.",
+      manifestoAccents: ["técnica", "apurada", "impecável", "acolhimento"],
+      bento: [
+        { title: "Integração de estética e beleza num só endereço", desc: "Otimize sua agenda realizando protocolos de pele, drenagem corporal e cuidados de beleza na Rua Francisco Teodoro." },
+        { title: "Curadoria de produtos profissionais", desc: "Selecionamos linhas reconhecidas por alta tolerância cutânea, fixação e nutrição real." },
+        { title: "Respeito absoluto ao seu horário", desc: "Fluxo interno organizado para que seu momento de cuidado nunca atrase seus compromissos do dia." }
+      ],
+      specialties: [
+        { title: "Estética Facial & Revitalização", badge: "Viço & Textura", desc: "Limpeza de pele detalhada, hidratação intensiva e recuperação imediata de luminosidade.", photo: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Terapias Corporais & Drenagem", badge: "Leveza", desc: "Drenagem linfática manual precisa e massagens remodeladoras para redução de retenção e fadiga.", photo: "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Arquitetura do Olhar & Epilação", badge: "Precisão", desc: "Design estratégico de sobrancelhas respeitando sua simetria facial natural.", photo: "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Rituais Integrados de Beleza", badge: "Experiência", desc: "Combinações personalizadas para eventos, manutenção semanal ou pausa restauradora.", photo: "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1000&q=80" }
+      ],
+      testimonials: [
+        { quote: "Espaço impecável na Vila Industrial. Equipe extremamente cuidadosa e pontual em todas as sessões.", author: "P. Rocha", tag: "Vila Industrial" },
+        { quote: "A limpeza de pele e a drenagem são diferenciadas. Atendimento direto e muito atencioso.", author: "G. Tavares", tag: "Campinas · Google" }
+      ],
+      steps: [
+        { title: "Escolha do Protocolo ou Combo", desc: "Defina na Pré-Avaliação 360° o cuidado principal e sua melhor janela de horário." },
+        { title: "Análise Rápida Pré-Sessão", desc: "Alinhamento das necessidades do dia antes de iniciar o procedimento." },
+        { title: "Execução Técnica Confortável", desc: "Ambiente climatizado, materiais descartáveis e atenção aos mínimos detalhes." },
+        { title: "Continuidade Sem Burocracia", desc: "Agendamento prioritário direto pelo WhatsApp oficial do espaço." }
+      ]
+    };
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script defer src="../assets/f4-engine.js"></script>
 </body>
 </html>
