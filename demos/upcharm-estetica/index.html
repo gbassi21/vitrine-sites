@@ -1,23 +1,71 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UPCharm Estética & Bem-Estar | Jardim Chapadão, Campinas - SP</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>body { font-family: 'Plus Jakarta Sans', sans-serif; } .font-editorial { font-family: 'Cormorant Garamond', serif; }</style>
+  <title>UPCharm Estética & Bem-Estar — Jardim Chapadão, Campinas</title>
+  <meta name="description" content="Estética facial, corporal, massoterapia e cuidados pessoais próximos ao Balão do Castelo — Rua Oliveira Cardoso, 215, Jardim Chapadão, Campinas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/f4-engine.css" />
 </head>
-<body class="bg-[#FAF7F5] text-stone-900 antialiased">
-  <div class="bg-stone-900 text-amber-100 text-xs py-2 px-4 text-center font-medium">✨ Vitrine Digital Premium criada sob medida para <strong>UPCharm Estética & Bem-Estar</strong></div>
-  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-16 space-y-16">
-    <section class="bg-white rounded-[2rem] p-8 sm:p-12 shadow-sm border border-stone-200/70 text-center space-y-6">
-      <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-tr from-amber-700 via-rose-400 to-amber-200 p-0.5 shadow-md"><div class="w-full h-full bg-white rounded-full flex items-center justify-center font-editorial text-2xl font-bold text-stone-800">UP</div></div>
-      <div class="space-y-2"><span class="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.2em] text-amber-800 font-semibold bg-amber-50 px-3.5 py-1 rounded-full">Estética & Beleza • Jardim Chapadão</span><h1 class="font-editorial text-4xl sm:text-6xl font-bold text-stone-900 leading-tight">UPCharm Estética & Bem-Estar</h1><p class="text-stone-600 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">Localização privilegiada próxima ao Balão do Castelo reunindo estética facial, corporal, massoterapia e cuidados pessoais em Campinas.</p></div>
-      <div class="max-w-md mx-auto space-y-3 pt-2"><a href="https://wa.me/5519989764076" target="_blank" rel="noopener" class="w-full flex items-center justify-between bg-stone-900 hover:bg-stone-800 text-amber-50 font-semibold px-6 py-4 rounded-2xl shadow-md transition"><span>✨ Agendar pelo WhatsApp (19) 98976-4076</span><span>→</span></a></div>
-    </section>
-    <section class="space-y-8"><h2 class="font-editorial text-3xl sm:text-5xl font-bold text-stone-900 text-center">Menu de Experiências</h2><div class="grid sm:grid-cols-2 gap-5"><div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm space-y-2"><h3 class="font-bold text-stone-900 text-lg">Estética Facial & Corporal</h3><p class="text-sm text-stone-600">Protocolos personalizados para revitalização, firmeza e contorno.</p></div><div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm space-y-2"><h3 class="font-bold text-stone-900 text-lg">Massoterapia & Drenagem</h3><p class="text-sm text-stone-600">Bem-estar profundo, alívio de tensões e redução de medidas.</p></div><div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm space-y-2"><h3 class="font-bold text-stone-900 text-lg">Design de Sobrancelhas & Epilação</h3><p class="text-sm text-stone-600">Acabamento delicado com técnicas seguras e higiênicas.</p></div><div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm space-y-2"><h3 class="font-bold text-stone-900 text-lg">Beleza Completa no Chapadão</h3><p class="text-sm text-stone-600">Praticidade ao lado do Balão do Castelo com atendimento pontual.</p></div></div></section>
-    <section class="bg-stone-900 text-stone-100 rounded-[2rem] p-8 sm:p-12 text-center space-y-5"><h2 class="font-editorial text-3xl sm:text-4xl font-bold text-amber-100">Visite o UPCharm</h2><p class="text-stone-300 text-sm sm:text-base">Rua Oliveira Cardoso, 215 (Próx. ao Balão do Castelo) — Jardim Chapadão, Campinas - SP • (19) 98976-4076</p><a href="https://wa.me/5519989764076" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-amber-200 hover:bg-amber-300 text-stone-950 font-bold px-8 py-4 rounded-2xl transition">Chamar no WhatsApp</a></section>
-  </main>
+<body>
+  <div id="app"></div>
+  <script>
+    window.CLINIC_DATA = {
+      edition: "estetica",
+      name: "UPCharm Estética & Bem-Estar",
+      shortName: "UPCharm Estética",
+      monogram: "UP",
+      watermark: "UPCHARM",
+      subnicho: "Estética, Massoterapia & Bem-Estar",
+      city: "Campinas - SP",
+      cityShort: "Campinas",
+      neighborhood: "Jardim Chapadão",
+      addressShort: "R. Oliveira Cardoso, 215",
+      addressFull: "Rua Oliveira Cardoso, 215 (Próx. ao Balão do Castelo) - Jardim Chapadão",
+      phone: "5519989764076",
+      phoneFormatted: "(19) 98976-4076",
+      rating: "4.8",
+      reviewsCount: 51,
+      eyebrow: "Estética & Massoterapia · Balão do Castelo · Campinas",
+      heroTitleHtml: "Estética de resultado e pausa <span class=\"accent-word\">restauradora</span> no <span class=\"accent-word\">Chapadão.</span>",
+      heroSubtitle: "A poucos metros do Balão do Castelo, o UPCharm integra estética facial, drenagem corporal, massoterapia e beleza executiva em um endereço tranquilo e de fácil acesso.",
+      sealText: "UPCHARM · JARDIM CHAPADÃO · CAMPINAS · ",
+      stats: [
+        { num: "4.8", decimals: 1, suffix: "/5", label: "Reputação Local", sub: "Clientes do Chapadão e Castelo" },
+        { num: "51", prefix: "+", label: "Relatos Verificados", sub: "Elogios à equipe e estrutura" },
+        { num: "1", label: "Endereço Completo", sub: "Estética, corpo e beleza integrados" },
+        { num: "100", suffix: "%", label: "Hora Marcada", sub: "Agendamento rápido via WhatsApp" }
+      ],
+      manifesto: "Cuidar da imagem e aliviar a tensão da rotina não deveria exigir cruzar a cidade — unimos técnica estética e bem-estar ao lado do Castelo.",
+      manifestoAccents: ["técnica", "estética", "bem-estar", "Castelo"],
+      bento: [
+        { title: "Localização nobre no Jardim Chapadão", desc: "Fácil chegada e estacionamento tranquilo na Rua Oliveira Cardoso, 215, colado ao eixo do Balão do Castelo." },
+        { title: "Massoterapia e estética sob o mesmo teto", desc: "Combine drenagem linfática, protocolos faciais e finalização de beleza em uma única janela da sua semana." },
+        { title: "Equipe estável e criteriosa", desc: "Profissionais treinadas para manter o mesmo padrão técnico em todos os atendimentos." }
+      ],
+      specialties: [
+        { title: "Estética Facial & Corporal", badge: "Revitalização", desc: "Protocolos direcionados para firmeza, hidratação profunda, limpeza clínica e contorno corporal.", photo: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Massoterapia & Drenagem Linfática", badge: "Corpo & Mente", desc: "Técnicas manuais precisas para desinchar, aliviar tensão cervical e restaurar energia.", photo: "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Sobrancelhas & Epilação Técnica", badge: "Acabamento", desc: "Simetria natural do olhar e epilação cuidadosa com materiais 100% descartáveis.", photo: "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=1000&q=80" },
+        { title: "Cuidados Executivos de Beleza", badge: "Praticidade", desc: "Atendimento ágil e pontual pensado para otimizar sua rotina no Jardim Chapadão.", photo: "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1000&q=80" }
+      ],
+      testimonials: [
+        { quote: "Excelente estrutura pertinho do Balão do Castelo. A drenagem e a parte estética são impecáveis.", author: "D. Prado", tag: "Jardim Chapadão" },
+        { quote: "Atendimento sempre no horário e ambiente super acolhedor. Virou minha parada semanal.", author: "V. Barros", tag: "Campinas · Google" }
+      ],
+      steps: [
+        { title: "Seleção na Pré-Avaliação 360°", desc: "Indique o serviço principal e o melhor período para sua agenda." },
+        { title: "Confirmação Direta via WhatsApp", desc: "Recepção ágil sem robôs confusos nem espera telefônica." },
+        { title: "Experiência Personalizada", desc: "Atendimento focado no seu conforto do início ao fim." },
+        { title: "Plano de Continuidade", desc: "Sugestão transparente de frequência ideal conforme seu objetivo." }
+      ]
+    };
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script defer src="../assets/f4-engine.js"></script>
 </body>
 </html>
